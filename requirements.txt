@@ -1,0 +1,12 @@
+# core
+python-dotenv>=1.0.0
+chromadb>=0.3.27
+langchain>=0.0.357
+google-genai>=0.1.0
+autogen-core>=0.2.0
+tqdm
+
+# utilities
+rich
+uvicorn
+psutil
